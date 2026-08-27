@@ -1,9 +1,3 @@
-"""Programme de démonstration de la médiathèque.
-
-C'est ICI, et seulement ici, qu'on fait des print() : les classes du
-package mediatheque ne font ni input() ni print(), pour rester testables.
-"""
-
 from mediatheque import Mediatheque, Livre, DVD, DocumentIndisponible
 
 

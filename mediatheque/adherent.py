@@ -1,5 +1,3 @@
-"""Classe Adherent."""
-
 from itertools import count
 
 from .erreurs import TropDEmprunts

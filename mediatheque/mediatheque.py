@@ -1,4 +1,3 @@
-"""Classe Mediatheque : orchestre documents, adhérents et prêts."""
 
 from .adherent import Adherent
 from .erreurs import DocumentIndisponible, DocumentInconnu
